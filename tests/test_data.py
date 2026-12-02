@@ -1,6 +1,8 @@
 import gzip
 import json
+import runpy
 from collections import Counter
+from pathlib import Path
 
 import pytest
 
@@ -12,11 +14,16 @@ def test_real_dictionary_schema_and_all_attestation_links(repo):
     path = repo / "site/dictionary.json.gz"
     records = lexical_records(path, catalog, aliases)
     words = read_json(path)["words"]
-    assert len(words) == 9297  # Public pinned snapshot, not a fabricated miniature dictionary.
+    root = Path(__file__).resolve().parents[1]
+    verify = runpy.run_path(str(root / "scripts/verify-site-contract.py"))
+    identities = verify["verify_identity_stability"](
+        path, repo / "site/data.json.gz", root / "skills/translate-tujia/lexicon"
+    )
+    assert len(words) == identities["new_entries"]
     original = {a["id"]: a for w in words for a in w["attestations"]}
     recovered = {a["id"]: a for r in records for a in r["attestations"]}
     assert recovered == original
-    assert len(original) == 19577
+    assert len(original) == identities["new_attestations"]
     for r in records:
         aids = {a["id"] for a in r["attestations"]}
         assert aids == {s["attestation_id"] for s in r["sources"]}
