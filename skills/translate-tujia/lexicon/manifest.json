@@ -50,16 +50,16 @@
         "sha256": "a65d3bb443b72f74519ba55ffd4f53ea25265b3deb2c6174bed18346723e28e3"
       },
       {
-        "bytes": 109745,
+        "bytes": 109987,
         "path": "02-001.jsonl",
-        "rows": 319,
-        "sha256": "6818c8fa222d0e2f16cff045399a8eca26b838972605a1734bbdc461cf2b4b19"
+        "rows": 320,
+        "sha256": "8476ba7f8f3d27dd57b970614c1c50fec9b3ea529f0dbc6a1c726ba1c3b931cf"
       },
       {
-        "bytes": 57937,
+        "bytes": 57371,
         "path": "02-002.jsonl",
-        "rows": 176,
-        "sha256": "01c809a5f29dd471800a47c28352de932c0f1e6b31770bd44abde9e7d45b7722"
+        "rows": 174,
+        "sha256": "113af903644246c33a7028f9826eeeff4e11a5a3e4d683bd9fdca3f1a0dd10a3"
       }
     ],
     "03": [
@@ -662,10 +662,10 @@
         "sha256": "f0c2e4a3e520171affe0b2cba62f5c0e4fe1320eacef8bf68b754406b93fab4e"
       },
       {
-        "bytes": 71088,
+        "bytes": 71091,
         "path": "20-002.jsonl",
         "rows": 220,
-        "sha256": "acee4f3cac47dee14851b3bfb74bac67c6d355f5ac65ec3ed5a9506ad392ffde"
+        "sha256": "a47c8cada0358bf3960adb106413817332b52e9e9dec354baf6c4c877f9732e8"
       }
     ],
     "21": [
@@ -1180,10 +1180,10 @@
     ],
     "39": [
       {
-        "bytes": 109518,
+        "bytes": 109521,
         "path": "39-000.jsonl",
         "rows": 335,
-        "sha256": "ebc17d68e6c8b7d29a06b44d032dbb74de37ee32c256a0455bc8b875079140da"
+        "sha256": "d4ace8a46cd3f8f91df0fe3411ec772ab48bb7fb531452953dd73bfddf2a677b"
       },
       {
         "bytes": 109853,
@@ -1852,10 +1852,10 @@
         "sha256": "da2f99054dea0d5e60d8ada562ec7fcc0951a7ebfea9f6d97a45fef221a385fe"
       },
       {
-        "bytes": 109996,
+        "bytes": 109999,
         "path": "5a-001.jsonl",
         "rows": 318,
-        "sha256": "4588023045e4ae4b11ad71e42b1448f2cb9adee1e4a9fca7d1ed075a3350b984"
+        "sha256": "81edba489d28c922c289aecc4a896cbdef5593c892368e51266107734efbf7e0"
       },
       {
         "bytes": 50925,
@@ -2152,10 +2152,10 @@
         "sha256": "fdb76330cbf704729d77614bc74c93ad849106b5862e0b4d18ee95787de14616"
       },
       {
-        "bytes": 109978,
+        "bytes": 109981,
         "path": "69-001.jsonl",
         "rows": 332,
-        "sha256": "b02219a41a8ef7a4ad5d02441b630f5183a3bd379b6b900e1225c63047610739"
+        "sha256": "d6e4f3730715952b420dc73d1dcd56d7d83ec49d441272d741730095e17b6bee"
       },
       {
         "bytes": 90342,
@@ -2432,10 +2432,10 @@
         "sha256": "3ddfe5a4eaecc294b63b8a63a03aae26cce0b88aacfb7264797106712f16b3e7"
       },
       {
-        "bytes": 109785,
+        "bytes": 109788,
         "path": "77-001.jsonl",
         "rows": 318,
-        "sha256": "9e0426ff609db1f809fd9ded068004a0a19036d0d6d57fd5f7fbff03f0c7ee22"
+        "sha256": "1631d91cf784d8d18b9eb005e9a3bb28c0dab7478be958e4b364e5d3f22da793"
       },
       {
         "bytes": 32150,
@@ -4762,16 +4762,16 @@
         "sha256": "d0d42420273eec7dce151b4339c89133875c94d15a8a608cbf827c9a9864cae5"
       },
       {
-        "bytes": 109841,
+        "bytes": 109846,
         "path": "ea-001.jsonl",
         "rows": 333,
-        "sha256": "fe95496a19203a906d43b9aab1bbe27636188b0a327ae6a6a7fef9d2e9665703"
+        "sha256": "4b64fe17858fbc6ade59044a630ce9dbbd4524309519ce9fbd9f7282691eb5e6"
       },
       {
-        "bytes": 68421,
+        "bytes": 68744,
         "path": "ea-002.jsonl",
-        "rows": 195,
-        "sha256": "47e562ef77fce4c34ca369c290d6e00b227c5ca354fe10d1942db1ae1e3b38ea"
+        "rows": 196,
+        "sha256": "be84cc5b7472be37250567f7b1de15db5ee543fcc7949794b102ebaef373f937"
       }
     ],
     "eb": [
@@ -18731,16 +18731,16 @@
     "term_notation",
     "accent_provenance"
   ],
-  "revision": "660d9d0d9f19f595894c4163d311f5d2de77e7b7",
+  "revision": "cb961870310709bccc7f3faf1818648317dbabbd",
   "shard_limit_bytes": 110000,
   "site_converter_sha256": {
     "grammar-notation.js": "455993460a54cfed1cdc51193524c2ba60b2d81f7bd6fa9b5eceb1f94fbacd00",
     "ipa-normalize.js": "88860819bd6484b6a862a7ebbdb3e00f2f56ee4b0fba0dd03be6e3592ab3f3d7",
     "lexical-reviews.js": "1a03ebd55d80b68f04ed7f4f0e3857b02ae40d785f77912714d75cdc0b71e2ba",
     "notation-profiles.js": "c55a952891410ff74f78253178bf3089a1af2b5a809dbc3555135b2d4cb0872b",
-    "notation-ui.js": "d77055e8e3d86e4032a8ee001ca5261967b283be3d4181d7d64e25ed3fc71d3e",
+    "notation-ui.js": "30d550eb6580c77839639e5454884e801058aef7f0c8cf1b45849e5331350971",
     "southern-notation.js": "b8f7915840ab63c5c2444a33287bfa362299eaa2c059526e4d167e93e2200d3d",
-    "spelling-boundaries.js": "ec8a1d70c4a095df1092f8be4029d5a80901edc94ccc295e70d8e8f3592f0851",
+    "spelling-boundaries.js": "1024abe6a4402476138bc12042733b95f43cde97bb4b0bf0a648be4ea3a1ee43",
     "yubao.js": "69a9ab93bf0f5ca7029df5eacead282469a089acbbdb0db0c37d93a2ec9d4392"
   },
   "source": "luggroo/bizic-dictionary/site/dictionary.json.gz",
