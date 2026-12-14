@@ -23,16 +23,26 @@ Include the usable forms, meaning, predicate or phrase class, scope, attachment 
 <a id="source-selection"></a>
 ## Source selection for Northern / Longshan
 
-1. **Retrieve Brassett 2006, then 2004.** Search the intended sense, related Chinese and English senses, collocations and example constructions in each source. Record useful candidates and the actual coverage of each search. Apply this order to songs and short phrases as well as prose. An explicit user source request sets a different priority; a locality request such as Longshan sets the target variety for this comparison.
+1. **Apply four tiers to comparable Longshan witnesses.** Match sense, usage and requested locality first. Apply the same order to prose, lyrics, short phrases and pronunciation review. Respect a specific request for a source or quotation.
+
+   | Tier | Sources |
+   | --- | --- |
+   | 1 | 李启群等《土家语汉语词典》 (`li2021-…`), Brassett 2006 and Brassett 2004, equally preferred |
+   | 2 | 田禹顺、田辉《汉土家语词典》 (`han-tujia-…`) |
+   | 3 | Other applicable material, including independent Longshan examples and continuous texts |
+   | 4 | 中国语保龙山点 (`yubao-60757`), including its vocabulary and sentences |
+
+   Search the intended sense and collocations across the first tier. Break ties using contextual fit and local evidence. For a gap, try the next tier. Keep other localities and Southern Tujia under their own source rules.
+
 2. **Resolve individual witnesses.** Inspect each candidate's `attestations`, original gloss, full form, linked notations, locality and source citation. On the [text-reader route](web-evidence.md), use the page's explicit witness/source fields and catalog canonical IDs; no gzip access is needed. For executable canonical data, resolve the witness source through `site/data.json.gz` and `sourceAliases`; for static shards, resolve `manifest.sources[r[2]].canonical_id`. Treat a merged entry's top-level source as entry metadata and inspect all relevant witnesses within it.
-3. **Compare supplementary evidence.** After recording the Brassett findings, consult explicitly localized Longshan materials, continuous texts and other Northern surveys for remaining gaps or conflicting local usage. When a local witness fits better, record its concrete advantage in meaning, construction or locality and the corresponding Brassett comparison. Describe an unlocalized Northern witness at its recorded scope. If a Brassett source is inaccessible, retain that availability status and continue with the available evidence.
-4. **Select a complete form or construction.** Prefer the supported 2006 analysis when the original witnesses justify it; retain source-specific differences when 2004 or localized evidence supplies a different form. Confirm syllable boundaries and lexical meaning from the full attestation. Use a verified paraphrase or plain Chinese insertion for an unresolved lexical slot, and finish the proposed clause with a concise note about essential construction uncertainty.
+3. **Compare witnesses by usage.** Distinguish the Tasha and Pojiao forms. Record the actual scope of unlocalized Northern evidence. If a source is unavailable, note the gap and continue with the others.
+4. **Select a complete form or construction.** Keep each selected form with its own pronunciation and preserve differences across sources. Confirm syllable boundaries and lexical meaning from the full attestation. Use a verified paraphrase or plain Chinese insertion for an unresolved lexical slot, and finish the proposed clause with a concise note about essential construction uncertainty.
 
 For Longshan translations and pronunciation review, use the China Language Resources Protection Project's Longshan survey (`yubao-60757`, point 60757) as a fallback. Some transcriptions contain errors. Check both vocabulary and examples against other Longshan sources for the same sense and construction. Prefer the complete form, paired spelling and IPA of a matching independent Longshan witness. A survey sentence can support a construction even when its transcription needs checking.
 
-If only this survey supplies the form, check editorial notes, `correctedTerm` and any available recording. Use documented corrections in translations. Preserve the original when quoting, with the correction identified separately. Flag unresolved readings as “语保龙山，记音待核”. For example, the [mountain path record](https://tujia.biz/entry/?id=yubao-60757-v-1277) corrects kāokūlā to kǎnkūlā (kanrkuxlax). Apply this correction only to that record. Keep other survey points under their own locality rules.
+If only this survey supplies the form, check editorial notes, `correctedTerm` and any available recording. Use documented corrections in translations. Preserve the original when quoting, with the correction identified separately. Flag unresolved readings as “语保龙山，记音待核”. For example, the [mountain path record](https://tujia.biz/entry/?id=yubao-60757-v-1277) corrects kāokūlā to kǎnkūlā (kanrkuxlax). Apply this correction only to that record. The separate Pojiao entry in 《汉土家语词典》 (p. 471) gives kǎnkùlà. Between these two witnesses, use kǎnkùlà for general Longshan and kǎnkūlā for the requested survey reading. Keep other survey points under their own locality rules.
 
-Keep a compact internal record per intended sense: **2006 evidence or search status; 2004 evidence or search status; supplementary evidence; selected attestation; reason for selection**. Reuse records for repeated senses and show this detail in requested audits.
+Keep a compact internal record per intended sense: the sources checked, their coverage, the selected attestation and why it fits. Reuse records for repeated senses and show this detail in requested audits.
 
 In the standalone `bizic-translator` project, the paths below are relative to the public-data checkout supplied as `--repo` (normally `.cache/bizic-data`), rather than the application directory. Follow the README to fetch that fixed source snapshot.
 

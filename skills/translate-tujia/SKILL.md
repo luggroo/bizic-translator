@@ -13,7 +13,7 @@ Translate in either direction, preserving participants, events, time, quantity, 
 
 Follow the requested source and target languages, dialect, locality, audience and register. When translating into Tujia without a dialect preference, use Northern/Longshan and state that basis once. When reading Tujia, identify its variety from the text and source. Prepare Northern and Southern versions separately when both are requested. Establish the task through [task setup](references/translation-workflow.md#establish-the-task). Use the designated dictionary, corpus and reference grammar at [tujia.biz](https://tujia.biz/), local tools and supplied materials under the [source rules](references/evidence.md).
 
-**龙山选词和定音**（含默认北部）按[来源优先级](references/evidence.md#source-selection)先查 Brassett 2006、2004 和其他龙山材料。中国语保龙山点（`yubao-60757`）的记音有误例，仅作补充。同义同用法有其他合适的龙山见证时，优先采用其完整词形。仅有语保龙山记录时，先查录音校订和编者注。用户指定来源时按指定来源核对。
+**龙山选词和定音**（含默认北部）先核对义项、用法和调查点，再按四级来源选形。第一级为《土家语汉语词典》与 Brassett 2006、2004，三者并列，第二级为《汉土家语词典》，第三级为其他适用材料，第四级为中国语保龙山点（`yubao-60757`）。同级按语境和搭配选用。用户指定来源时遵从指定。按[来源与校订](references/evidence.md#source-selection)核对具体见证。
 
 按 [output policy](references/output.md) 交付：原文在上、译文在下。一个源句可对应多个目标小句；各独立目标小句另起行、各有一组三行gloss，以实际连接或从属关系决定成组边界。土家语译文默认用调号拼音，**没有固定声调的词缀与格助词可不标调**；用户要 IPA 时只用 IPA。gloss（含 PDF）固定按“拼音 → IPA → gloss”三行逐词对齐；叶式拼音仅在用户要求时参照 Feng 的规则或对应例句处理。
 

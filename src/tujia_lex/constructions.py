@@ -6,7 +6,7 @@ translation still uses the skill's source-specific Pinyin/IPA conversion workflo
 from __future__ import annotations
 
 from .retrieval import supports, rejected_reason
-from .static import source_priority
+from .static import source_priority, witness_priority
 
 BASE = 'https://github.com/luggroo/bizic-dictionary/blob/072046c39261cf536e0ce29f06779cd3eeb99219/docs/reference-grammar.md#'
 REGISTRY = {
@@ -27,7 +27,7 @@ REGISTRY = {
 
 def lexical_form(record):
     """Pick an attestation, then only its own forms/notations (never array zip)."""
-    sources = sorted(record.get('sources', []), key=lambda s: (0 if s.get('canonical_id') == 'brassett-2006' else (1 if s.get('canonical_id') == 'brassett-2004' else 2), s.get('attestation_id', '')))
+    sources = sorted(record.get('sources', []), key=lambda s: (witness_priority(s.get('canonical_id') or s.get('id')), s.get('attestation_id', '')))
     aid = sources[0].get('attestation_id') if sources else None
     if record.get('record_type') == 'survey_lexeme':
         aid = record['id']

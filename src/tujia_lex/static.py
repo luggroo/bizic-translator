@@ -67,6 +67,20 @@ class StaticLexicon:
         return sorted(results, key=lambda r: (source_priority(r), r['id']))[:top_k]
 
 
+# Longshan source tiers. Use canonical source IDs after resolving aliases.
+TUJIA_CHINESE = '1VDngCDDjw0JOIYIY2J0-024kzALIHJqf'  # 李启群等《土家语汉语词典》
+CHINESE_TUJIA = '129i49OLgzuSONFwWnK20mUjMJ5vH86FF'  # 田禹顺、田辉《汉土家语词典》
+_SOURCE_TIERS = {
+    TUJIA_CHINESE: 0, 'brassett-2006': 0, 'brassett-2004': 0,
+    CHINESE_TUJIA: 1,
+    'yubao-60757': 3,
+}
+
+
+def witness_priority(canonical):
+    return _SOURCE_TIERS.get(canonical, 2)
+
+
 def source_priority(record):
-    aliases = {s.get('canonical_id', s.get('id')) for s in record.get('sources', [])}
-    return 0 if 'brassett-2006' in aliases else (1 if 'brassett-2004' in aliases else 2)
+    return min((witness_priority(s.get('canonical_id') or s.get('id'))
+                for s in record.get('sources', [])), default=witness_priority(record.get('source')))

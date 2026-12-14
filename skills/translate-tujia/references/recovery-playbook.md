@@ -3,7 +3,7 @@
 
 Use this page to select the next action when retrieval, grammar or transcription needs another route. Apply it to the main Skill and the synonym-lite route.
 
-**Fast path:** source meaning → Brassett 2006/2004 → static synonym-lite (BGE only when explicitly requested) → original witness → relevant grammar topic → complete clause. Reuse records and loaded assets throughout.
+**Fast path:** source meaning → [source selection](evidence.md#source-selection) → static synonym-lite (BGE only when explicitly requested) → original witness → relevant grammar topic → complete clause. Reuse records and loaded assets throughout.
 
 | Situation | Action | Continue with |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Use this page to select the next action when retrieval, grammar or transcription
 | Reusable asset storage | Record paths and lifecycle in `.local/tujia-runtime.json`; use retained storage for reusable assets and temporary paths for scratch/tests. | Reused assets or static lookup while storage is arranged. |
 | Compound or literary expression | Use [semantic decomposition](semantic-decomposition.md) to retrieve paraphrases, predicates, participants and results. | An equivalent native construction. |
 | Broad semantic neighbor | Inspect meaning, semantic roles, context and any feature needing an extra modifier. | The candidate that preserves the intended meaning. |
-| Locality selection | Compare Brassett 2006, 2004 and localized Longshan evidence; record the locality of selected spans. | A consistent target variety. |
+| Locality selection | Apply the four Longshan tiers and record the locality of selected spans. | A consistent target variety. |
 | Conflicting witnesses | Inspect the full attestation, linked notation and adjacent text; prefer the better-supported local record. | A selected complete form with its source retained. |
 | Related story or cultural summary | Retrieve continuous passages for matching events and participants. | The requested story's names, causes and ending. |
 | New sentence | Apply a productive construction with matching event roles and predicate class. | A complete composed clause. |
