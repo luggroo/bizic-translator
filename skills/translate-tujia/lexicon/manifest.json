@@ -19122,7 +19122,7 @@
   },
   "format": 2,
   "index_keys": 241083,
-  "metadata_source_sha256": "e1b7267051580b59d5472090e5e227fec3bd5bfef9232da3e1efe47ab9af4d0e",
+  "metadata_source_sha256": "69030c6fff9a93fa57ea617285d75ebf7f816cf567407be445abd40cc13130be",
   "record_fields": [
     "entry_id",
     "attestation_id",
@@ -19139,14 +19139,14 @@
     "term_notation",
     "accent_provenance"
   ],
-  "revision": "521e43a781879f1f9292b8346770713fb5726122",
+  "revision": "0c958e3a809f60ab24a394d26b7af7149a43d4fa",
   "shard_limit_bytes": 110000,
   "site_converter_sha256": {
     "grammar-notation.js": "455993460a54cfed1cdc51193524c2ba60b2d81f7bd6fa9b5eceb1f94fbacd00",
-    "ipa-normalize.js": "88860819bd6484b6a862a7ebbdb3e00f2f56ee4b0fba0dd03be6e3592ab3f3d7",
+    "ipa-normalize.js": "c1da809db1b090b150887ca9c066a27eb43f653528918d619272d2bc5035a274",
     "lexical-reviews.js": "d2d7fb03c27d4da47805a69162b9334fdd3e8d95aa7359f413eeb5683052b397",
     "notation-profiles.js": "c55a952891410ff74f78253178bf3089a1af2b5a809dbc3555135b2d4cb0872b",
-    "notation-ui.js": "2ac22a6b0910a73455426597a39aa968f31292a34745b055d050038c2747d274",
+    "notation-ui.js": "6e01f0a609a14ad12ec2e1f141ce30e440471bc66f20f42c4e1263a367ea4b43",
     "southern-notation.js": "b8f7915840ab63c5c2444a33287bfa362299eaa2c059526e4d167e93e2200d3d",
     "spelling-boundaries.js": "1024abe6a4402476138bc12042733b95f43cde97bb4b0bf0a648be4ea3a1ee43",
     "yubao.js": "0d725f4910236d611a149b52be610c0d4eed8369e8b89cb22e0a7db23222db9a"
