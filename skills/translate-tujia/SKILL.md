@@ -13,6 +13,8 @@ Translate in either direction, preserving participants, events, time, quantity, 
 
 Follow the requested source and target languages, dialect, locality, audience and register. When translating into Tujia without a dialect preference, use Northern/Longshan and state that basis once. When reading Tujia, identify its variety from the text and source. Prepare Northern and Southern versions separately when both are requested. Establish the task through [task setup](references/translation-workflow.md#establish-the-task). Use the designated dictionary, corpus and reference grammar at [tujia.biz](https://tujia.biz/), local tools and supplied materials under the [source rules](references/evidence.md).
 
+**龙山选词和定音**（含默认北部）按[来源优先级](references/evidence.md#source-selection)先查 Brassett 2006、2004 和其他龙山材料。中国语保龙山点（`yubao-60757`）的记音有误例，仅作补充。同义同用法有其他合适的龙山见证时，优先采用其完整词形。仅有语保龙山记录时，先查录音校订和编者注。用户指定来源时按指定来源核对。
+
 按 [output policy](references/output.md) 交付：原文在上、译文在下。一个源句可对应多个目标小句；各独立目标小句另起行、各有一组三行gloss，以实际连接或从属关系决定成组边界。土家语译文默认用调号拼音，**没有固定声调的词缀与格助词可不标调**；用户要 IPA 时只用 IPA。gloss（含 PDF）固定按“拼音 → IPA → gloss”三行逐词对齐；叶式拼音仅在用户要求时参照 Feng 的规则或对应例句处理。
 
 **数字全部写出读音。** 目标语译文中的年份、日期、数量、序数、百分比和编号等，全部写成目标方言的读音；拼音行写带调拼音，IPA 行写对应音标。按语境选择数值读法或逐位读法，并核对数词、单位和量词。例如北部的“2”写作 niē /ȵiɛ⁵⁵/；年份和日期同样须完整展开读音。

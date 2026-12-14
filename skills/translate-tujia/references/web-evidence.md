@@ -31,7 +31,7 @@ Constructing a URL from a **published template and an observed key/ID** is suppo
 
 The complete dialect tables establish presence within their export when actually read to completion. They do not replace witness pages. A truncated extraction or reader `find` miss cannot establish absence. Query summaries and entry headings may aggregate sources; inspect each chosen witness's own meaning, original form, scheme, dialect, locality and citation. `Source ID`, canonical source ID, entry ID and attestation ID are different fields. Unknown locality stays unknown.
 
-For Northern evidence, prioritize Brassett 2006 → Brassett 2004 → localized Longshan examples, then other source-labeled Northern records. For Southern evidence, select forms from Tian, Chen, Xiang, Li or a named survey locality as appropriate. Reuse a complete construction already cited in the topic reference.
+For Northern evidence, prioritize Brassett 2006 → Brassett 2004 → localized Longshan examples, then other source-labeled Northern records. Within Longshan, prefer independent local witnesses over the Longshan survey (`yubao-60757`) for the same sense and usage. If the survey is the only witness, check [recording-based corrections](evidence.md#source-selection) before selecting a reading. For Southern evidence, select forms from Tian, Chen, Xiang, Li or a named survey locality as appropriate. Reuse a complete construction already cited in the topic reference.
 
 ## Access and stopping rules
 
