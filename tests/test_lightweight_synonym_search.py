@@ -57,12 +57,36 @@ def test_five_user_constructions_are_explicitly_provisional():
 
 def test_source_priority_and_dialect():
     m = load_module()
-    assert m.source_priority("brassett-2006") < m.source_priority("brassett-2004")
-    assert m.source_priority("brassett-2004") < m.source_priority("other")
+    from tujia_lex.static import TUJIA_CHINESE, CHINESE_TUJIA, source_priority
+    first = m.source_priority(TUJIA_CHINESE)
+    assert first == m.source_priority("brassett-2006") == m.source_priority("brassett-2004")
+    assert first < m.source_priority(CHINESE_TUJIA) < m.source_priority("other") < m.source_priority("yubao-60757")
+    assert source_priority({"sources": [{"id": "yubao-60757"}, {"canonical_id": TUJIA_CHINESE}]}) == first
     assert m.is_in_dialect("北部", "north")
     assert not m.is_in_dialect("南部", "north")
     assert m.is_in_dialect("南部", "south")
     assert not m.is_in_dialect("未标明", "north")
+
+
+def test_longshan_tiers_before_truncation():
+    mod = load_module()
+    from tujia_lex.static import TUJIA_CHINESE, CHINESE_TUJIA, source_priority
+    from tujia_lex.constructions import lexical_form
+    from tujia_lex.pronunciation import source_priority as pronunciation_priority
+    order = [TUJIA_CHINESE, CHINESE_TUJIA, "other", "yubao-60757"]
+    query = "路"
+    class Lexicon:
+        manifest = {"record_fields": ["source", "dialect", "entry_id", "attestation_id"]}
+        def _bucket(self, bucket):
+            return {query: [[source, "北部", source, source]
+                            for source in ["yubao-60757"] * 105 + order[-2::-1]]}
+    result = mod.run(query, None, CONCEPTS, lexicon=Lexicon(), max_queries=1)
+    assert [w["source"] for w in result["candidate_results"][0]["witnesses"]] == order
+    assert [pronunciation_priority({"canonical_source": key}) for key in order] == list(range(4))
+    assert source_priority({"source": "yubao-60757"}) == 3
+    record = {"id": "merged", "sources": [{"canonical_id": key, "attestation_id": key} for key in reversed(order)],
+              "attestations": [{"id": key, "term": key} for key in order]}
+    assert lexical_form(record)["term"] == TUJIA_CHINESE
 
 
 def test_exact_lookup_and_provenance(tmp_path):
@@ -99,8 +123,8 @@ def test_exact_lookup_and_provenance(tmp_path):
     assert result["mode"] == "skill_based" and not result["embedding_run"]
     assert result["candidate_results"][0]["dialect_filtered_hits"] == 2
     got = result["candidate_results"][0]["witnesses"]
-    assert got[0]["canonical_source"] == "brassett-2006"
-    assert got[0]["attestation_id"] == "a2"
+    assert {(w["canonical_source"], w["attestation_id"]) for w in got} == {
+        ("brassett-2006", "a2"), ("brassett-2004", "a1")}
 
 
 def test_cli_five_examples_on_real_shards_if_present():

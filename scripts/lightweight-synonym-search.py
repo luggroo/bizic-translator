@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from tujia_lex.query_plan import plan, normalize
-from tujia_lex.static import StaticLexicon, bucket_of
+from tujia_lex.static import StaticLexicon, bucket_of, witness_priority as source_priority
 
 DEFAULT_LEXICON = ROOT / "skills/translate-tujia/lexicon"
 DEFAULT_CONCEPTS = ROOT / "skills/tujia-synonym-lite/concepts.json"
@@ -27,14 +27,6 @@ def candidate_queries(query: str, concept_map: dict, related: str = "", max_quer
     shared = plan(query, related=[x.strip() for x in related.split(",") if x.strip()],
                   max_queries=max_queries)
     return concept, [{"query": q.query, "relation": q.relation} for q in shared.queries]
-
-
-def source_priority(canonical: str) -> int:
-    if canonical == "brassett-2006":
-        return 0
-    if canonical == "brassett-2004":
-        return 1
-    return 2
 
 
 def is_in_dialect(value: str, wanted: str | None) -> bool:
@@ -66,7 +58,7 @@ def run(query: str, directory: Path, concept_path: Path, related: str = "",
     for candidate in queries:
         # Exact matching; lookup validates the SHA-256 and file sizes before returning rows.
         cached_rows = lexicon._bucket(bucket_of(candidate["query"]))
-        raw_rows = cached_rows.get(normalize(candidate["query"]), [])[:100]
+        raw_rows = cached_rows.get(normalize(candidate["query"]), [])
         matches = []
         for raw in raw_rows:
             row = dict(zip(fields, raw))

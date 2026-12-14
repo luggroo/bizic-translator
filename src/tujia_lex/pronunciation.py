@@ -14,6 +14,8 @@ from pathlib import Path
 import re
 import unicodedata
 
+from .static import witness_priority
+
 ACCENTS = {'\u0304': 'H', '\u0301': 'R', '\u030c': 'L', '\u0300': 'F'}
 YE_TONES = {'x': 'H', 'f': 'R', 'r': 'L', 'v': 'F'}
 IPA_TONES = {'55': 'H', '51': 'F', '53': 'F', '35': 'R', '24': 'R', '21': 'L'}
@@ -259,4 +261,4 @@ class PronunciationLookup:
 
 
 def source_priority(hit):
-    return {'brassett-2006': 0, 'brassett-2004': 1}.get(hit['canonical_source'], 2)
+    return witness_priority(hit['canonical_source'])

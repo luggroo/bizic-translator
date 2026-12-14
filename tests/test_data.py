@@ -1,6 +1,8 @@
 import gzip
+import hashlib
 import json
 from collections import Counter
+from pathlib import Path
 
 import pytest
 
@@ -12,11 +14,19 @@ def test_real_dictionary_schema_and_all_attestation_links(repo):
     path = repo / "site/dictionary.json.gz"
     records = lexical_records(path, catalog, aliases)
     words = read_json(path)["words"]
-    assert len(words) == 9297  # Public pinned snapshot, not a fabricated miniature dictionary.
+    # The evaluation snapshot predates the two 2021 dictionaries. For an exact
+    # match to the shipped lexicon, check both counts against its pinned manifest.
+    counts = (9297, 19577)
+    manifest_path = Path(__file__).resolve().parents[1] / "skills/translate-tujia/lexicon/manifest.json"
+    if manifest_path.exists():
+        manifest = read_json(manifest_path)
+        if hashlib.sha256(path.read_bytes()).hexdigest() == manifest["source_sha256"]:
+            counts = (manifest["dictionary_entries"], manifest["dictionary_attestations"])
+    assert len(words) == counts[0]
     original = {a["id"]: a for w in words for a in w["attestations"]}
     recovered = {a["id"]: a for r in records for a in r["attestations"]}
     assert recovered == original
-    assert len(original) == 19577
+    assert len(original) == counts[1]
     for r in records:
         aids = {a["id"] for a in r["attestations"]}
         assert aids == {s["attestation_id"] for s in r["sources"]}
