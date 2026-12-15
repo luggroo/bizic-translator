@@ -37,3 +37,10 @@ dist/
 !/scripts/screen-velar-second.py
 !/scripts/check_gloss_labels.py
 !/docs/loan-pronunciation-lookup.md
+
+# Reviewed experiments imported with their original relative links.
+!/docs/translation-examples/
+!/docs/translation-runs/
+!/docs/translation-runs/**/records.zip
+!/docs/translate-tujia-skill-evaluation.*
+!/scripts/pinned.py
