@@ -232,13 +232,13 @@ def corpus_records(repo):
     return result
 
 
-def collect(repo, dictionary=None, include_surveys=True):
+def collect(repo, dictionary=None, include_surveys=True, *, grammar_repo=None):
     repo = Path(repo)
     catalog, aliases = source_catalog(repo)
     lex = lexical_records(dictionary or repo / "site/dictionary.json.gz", catalog, aliases)
     entry_notes = read_json(dictionary or repo / "site/dictionary.json.gz").get("editorialNotesByWordId", {})
     survey_lex, sentences = survey_records(repo, entry_notes)
-    records = lex + (survey_lex if include_surveys else []) + sentences + longshan_records(repo) + grammar_records(repo) + corpus_records(repo)
+    records = lex + (survey_lex if include_surveys else []) + sentences + longshan_records(repo) + grammar_records(grammar_repo or repo) + corpus_records(repo)
     ids = [r["id"] for r in records]
     if len(ids) != len(set(ids)):
         raise ValueError("Duplicate retrieval record IDs")

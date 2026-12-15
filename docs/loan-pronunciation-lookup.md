@@ -2,18 +2,18 @@
 
 ## 吉首和重庆的文白异读
 
-输入 `python3 scripts/lookup-loan.py 架 --local-readings` 可查吉首白读 `ka5` 和文读 `tɕia5`。李启群《吉首方言研究》第 39 页分别举「十字架儿」和「吵架」，《汉字音典》吉首白读还举「葡萄架」。搜索 `ga` 和 `jia` 都能找到这个汉字。`--register 白` 筛选白读。每个结果的 `witnesses` 保留各出处的页码或行号、用例和原本的文白标记。[原书逐条转录](../data/loan-sources/jishou-li-2002.tsv)
+输入 `python3 scripts/lookup-loan.py 架 --local-readings` 可查吉首白读 `ka5` 和文读 `tɕia5`。李启群《吉首方言研究》第 39 页分别举「十字架儿」和「吵架」，《汉字音典》吉首白读还举「葡萄架」。搜索 `ga` 和 `jia` 都能找到这个汉字。`--register 白` 筛选白读。每个结果的 `witnesses` 保留各出处的页码或行号、用例和原本的文白标记。[原书逐条转录](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/loan-sources/jishou-li-2002.tsv)
 
-吉首有文白标记的检索字共 101 个，96 个两读俱全，3 个仅标文，2 个仅标白。其中《吉首方言研究》第 37–40 页有 89 条对照、86 个不同字；《汉字音典》两份电子字表合计 8,181 行，吉首表显式标注文白的字有 66 个。这些来源重合 51 字。原书对「解」和「间」分组举例，工作簿逐条保留。重庆字表补当地另有记录的读音，保留其原有的用例和标注。[Excel 工作簿](../data/han-registers.xlsx) · [101 字对照表 TSV](../data/han-registers.tsv) · [来源与版本](../data/loan-sources/register-sources.json)
+吉首有文白标记的检索字共 101 个，96 个两读俱全，3 个仅标文，2 个仅标白。其中《吉首方言研究》第 37–40 页有 89 条对照、86 个不同字；《汉字音典》两份电子字表合计 8,181 行，吉首表显式标注文白的字有 66 个。这些来源重合 51 字。原书对「解」和「间」分组举例，工作簿逐条保留。重庆字表补当地另有记录的读音，保留其原有的用例和标注。[Excel 工作簿](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/han-registers.xlsx) · [101 字对照表 TSV](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/han-registers.tsv) · [来源与版本](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/loan-sources/register-sources.json)
 
-见系二等专项从《广韵》按音韵地位逐条筛查，另列影、晓、匣等喉音字。查「二等书页外线索」可见「鞋」在吉首有显式的文白标注，「皆」的两种声形则各出自一个调查点。复核地方读音时，表中保留小韵、反切、吉首与重庆的实际读音以及各自的证据。[1,573 条中古字条和地方读音](../data/loan-sources/velar-second/screen.tsv)
+见系二等专项从《广韵》按音韵地位逐条筛查，另列影、晓、匣等喉音字。查「二等书页外线索」可见「鞋」在吉首有显式的文白标注，「皆」的两种声形则各出自一个调查点。复核地方读音时，表中保留小韵、反切、吉首与重庆的实际读音以及各自的证据。[1,573 条中古字条和地方读音](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/loan-sources/velar-second/screen.tsv)
 
 ## 南北借词音映射
 
 最终成果为可直接查读音的表，运行时不需要知道来源、代查字或历时推导。
 
-- [北部表](../data/loan-readings-north.tsv)：13,018 个汉字，含多音候选。
-- [南部表](../data/loan-readings-south.tsv)：13,023 个汉字，含多音候选。
+- [北部表](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/loan-readings-north.tsv)：13,018 个汉字，含多音候选。
+- [南部表](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/loan-readings-south.tsv)：13,023 个汉字，含多音候选。
 - 两表均为 UTF-8 TSV，列为“汉字、调号拼音、IPA、分义”；不含来源或推导列。
 - CLI 读取同一份压缩 JSON 映射表，仅依赖 Python 标准库。多音候选的优先级已离线确定。
 

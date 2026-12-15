@@ -37,6 +37,7 @@ def main(argv=None):
     b = sub.add_parser("build")
     b.add_argument("--repo", default=".")
     b.add_argument("--dictionary")
+    b.add_argument("--grammar-repo", type=Path, help="Resolved Apps grammar root (legacy default: --repo)")
     b.add_argument("--output", required=True)
     b.add_argument("--model-path", default="BAAI/bge-base-zh-v1.5")
     b.add_argument("--batch-size", type=int, default=32)
@@ -80,7 +81,7 @@ def main(argv=None):
             from .data import collect, read_json
             from .index import build_index
             from .embedding import BGEEncoder
-            records = collect(args.repo, args.dictionary)
+            records = collect(args.repo, args.dictionary, grammar_repo=args.grammar_repo)
             # Assert full dictionary coverage before spending CPU on embeddings.
             dictionary_path = Path(args.dictionary or Path(args.repo) / "site/dictionary.json.gz")
             source_words = read_json(dictionary_path)["words"]
@@ -95,7 +96,7 @@ def main(argv=None):
             dictionary = Path(args.dictionary or Path(args.repo) / "site/dictionary.json.gz")
             repo = Path(args.repo)
             paths = [dictionary, repo / "site/data.json.gz", repo / "site/longshan-texts.json",
-                     repo / "docs/reference-grammar.md", repo / "site/yubao-manifest.json"]
+                     (args.grammar_repo or repo) / "docs/reference-grammar.md", repo / "site/yubao-manifest.json"]
             paths += [repo / "site" / f for f in read_json(repo / "site/yubao-manifest.json")]
             hashes = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in paths}
             revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=repo, capture_output=True, text=True)
