@@ -3,7 +3,8 @@ name: Test Chinese-loan phonology
 on:
   pull_request:
     paths:
-      - 'data/loan-sources/**'
+      - 'inputs.lock.json'
+      - 'scripts/pinned.py'
       - 'src/tujia_lex/loan_lookup.py'
       - 'src/tujia_lex/loan_build.py'
       - 'scripts/build-loan-readings.py'
@@ -21,7 +22,8 @@ on:
       - '.github/workflows/check-loan-phonology.yml'
   push:
     paths:
-      - 'data/loan-sources/**'
+      - 'inputs.lock.json'
+      - 'scripts/pinned.py'
       - 'src/tujia_lex/loan_lookup.py'
       - 'src/tujia_lex/loan_build.py'
       - 'scripts/build-loan-readings.py'
@@ -51,6 +53,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Resolve reviewed research and grammar
+        run: python scripts/pinned.py
       - name: Install tests
         run: python -m pip install -e '.[loan-build]' 'pytest>=8,<9'
       - name: Check northern and southern loan mapping
@@ -61,5 +65,6 @@ jobs:
           python scripts/build-local-readings.py
           python scripts/screen-velar-second.py --check
           python scripts/export-register-table.py --tsv data/han-registers.tsv
-          git diff --exit-code -- data/han-registers.tsv src/tujia_lex/loan_data/local-readings.json.gz skills/translate-tujia/assets/local-readings.json.gz
-          git diff --exit-code -- src/tujia_lex/loan_data/readings.json.gz data/loan-readings-north.tsv data/loan-readings-south.tsv data/loan-sources/homophone-build-audit.json.gz data/loan-sources/compiled-readings-summary.json skills/translate-tujia/assets/loan-readings.json.gz skills/translate-tujia/scripts/lookup-loan.py
+          python scripts/pinned.py --check
+          git diff --exit-code -- src/tujia_lex/loan_data/local-readings.json.gz skills/translate-tujia/assets/local-readings.json.gz
+          git diff --exit-code -- src/tujia_lex/loan_data/readings.json.gz skills/translate-tujia/assets/loan-readings.json.gz skills/translate-tujia/scripts/lookup-loan.py

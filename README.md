@@ -1,6 +1,10 @@
 # Bizic Translator · 土家语翻译
 
-查汉字文白读音，可以按字看吉首原音、用例和出处。对照表收有 101 个检索字，取自李启群《吉首方言研究》第 37–40 页和《汉字音典》。重庆字表补充异读。工作簿附《广韵》二等牙、喉音的逐条核查结果。[下载文白对照工作簿](data/han-registers.xlsx) · [查询用法](docs/loan-pronunciation-lookup.md)
+[实验记录](docs/translation-runs/) · [翻译样例](docs/translation-examples/) · [技能评测](docs/translate-tujia-skill-evaluation.md) · [展示文件](showcase/)
+
+借词及文白读音的研究主本由 bizic-dictionary 维护。语法正文由 bizic-apps 维护。运行 **python scripts/pinned.py** 从 inputs.lock.json 的固定提交取得编译及研究测试输入，校验 SHA-256，按旧行号还原语法。无需取数即可用已打包的查询表。rules.json 与 characters.json.gz 是已安装包所需的兼容副本，取数时只校验，不覆盖。不要直接修改受管路径。编译后用 **python scripts/pinned.py --check** 对照上游。完整离线研究包请先取数再打包。
+
+查汉字文白读音，可以按字看吉首原音、用例和出处。对照表收有 101 个检索字，取自李启群《吉首方言研究》第 37–40 页和《汉字音典》。重庆字表补充异读。工作簿附《广韵》二等牙、喉音的逐条核查结果。[下载文白对照工作簿](https://github.com/luggroo/bizic-dictionary/blob/3935ca86331f083950658cac263d25f88c3f8286/research/loan-phonology/data/han-registers.xlsx) · [查询用法](docs/loan-pronunciation-lookup.md)
 
 [汉借词离线补音查询](docs/loan-pronunciation-lookup.md)：北部永顺→吉首，南部解放岩→吉首，保留多音分义；一字缺失，整词不标发音。
 
@@ -98,11 +102,12 @@ python -m venv .venv
 .venv/bin/python -m pip install --no-build-isolation --no-deps -e .
 
 # Public source material remains external and ignored.
-# HEAD/main includes the full current public dictionary, surveys, and grammar.
+# Resolve reviewed grammar from Apps and its cited evidence from Dictionary.
+.venv/bin/python scripts/pinned.py
 # For a reproducible run, pin a single source commit when cloning and use its
 # site/dictionary.json.gz and other files together; do not mix snapshots.
 git clone https://github.com/luggroo/bizic-dictionary.git .cache/bizic-data
-git -C .cache/bizic-data rev-parse HEAD
+git -C .cache/bizic-data checkout --detach 1ace561ee01f164c1847a12ce568cb65cd71c6e3
 .venv/bin/python scripts/download-embedding-model.py
 ```
 
@@ -111,7 +116,7 @@ The model downloader pins `BAAI/bge-base-zh-v1.5` revision `f03589ceff5aac7111bd
 ## Index and query
 
 ```bash
-.venv/bin/tujia-lex build --repo .cache/bizic-data \
+.venv/bin/tujia-lex build --repo .cache/bizic-data --grammar-repo .cache/apps \
   --model-path .cache/models/bge-base-zh-v1.5 --output .cache/bge-index --batch-size 32 --threads 4
 
 # Literal lookup; --substring provides a separate literal substring baseline.
@@ -199,7 +204,7 @@ python scripts/export-readable-lexicon.py build \
   --metadata-source .cache/bizic-data/site/data.json.gz \
   --site-root .cache/bizic-data/site \
   --output skills/translate-tujia/lexicon \
-  --revision "$(git -C .cache/bizic-data rev-parse HEAD)"
+  --revision "$(git -C .cache/bizic-data checkout --detach 1ace561ee01f164c1847a12ce568cb65cd71c6e3)"
 ```
 
 For an agent with GitHub text reads but no mounted Python data, read only the manifest and matching shard (not all shards); match normalized `k`. Row `r` is a compact array ordered by the manifest's `record_fields`.

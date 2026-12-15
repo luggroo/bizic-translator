@@ -1,0 +1,159 @@
+{
+  "inputs": [
+    {
+      "repository": "bizic-dictionary",
+      "commit": "3935ca86331f083950658cac263d25f88c3f8286",
+      "files": {
+        ".cache/data/grammar-only/reference.jsonl": [
+          "data/grammar-only/reference.jsonl",
+          "21a457cccac755be65460165a00da2e26d0932c744729f99918335acf3483df9"
+        ],
+        "data/han-registers.tsv": [
+          "research/loan-phonology/data/han-registers.tsv",
+          "08be965acc4275fda9310572fd625e52771cb860ad118c1205453181e0ca55a9"
+        ],
+        "data/han-registers.xlsx": [
+          "research/loan-phonology/data/han-registers.xlsx",
+          "4695938b38c2e4c28fb2a4e371c718dd0e0c3a949c9ab7c72b7c59f28d59ef37"
+        ],
+        "data/loan-readings-north.tsv": [
+          "research/loan-phonology/data/loan-readings-north.tsv",
+          "b5c2ba984caaf064bb3d628f658111637594db20d58771ff47dbe7ab841cccef"
+        ],
+        "data/loan-readings-south.tsv": [
+          "research/loan-phonology/data/loan-readings-south.tsv",
+          "1dc11f09924b9b8d9689395de86acdd4e3fbe9db67a1c9386194f2d3858a0698"
+        ],
+        "data/loan-sources/UPSTREAM-LICENSE": [
+          "research/loan-phonology/data/loan-sources/UPSTREAM-LICENSE",
+          "4efc5748b42cf437e2a2584d6eca83904715114b290cea511cc6ce93e5b17e6c"
+        ],
+        "data/loan-sources/chongqing.tsv": [
+          "research/loan-phonology/data/loan-sources/chongqing.tsv",
+          "d9aa9bc1bda3dbaeaf6819c54af831a6b67ed4dd4e554cc82330958eb6a713a7"
+        ],
+        "data/loan-sources/compiled-readings-summary.json": [
+          "research/loan-phonology/data/loan-sources/compiled-readings-summary.json",
+          "965abe6cb32ea385e61ad920008b1bf69ddfb9a75ec8dd54291807b92faa504a"
+        ],
+        "data/loan-sources/historical-homophones.json.gz": [
+          "research/loan-phonology/data/loan-sources/historical-homophones.json.gz",
+          "fcf940db5d349884e52c3194e75fb9b178e45ac7efdd9024266a0b854106b51c"
+        ],
+        "data/loan-sources/historical-source-manifest.json": [
+          "research/loan-phonology/data/loan-sources/historical-source-manifest.json",
+          "1c2db02a2fbe4009dc6c43d82758e5f62647093555c5d6ae17cb3370a7c6ebca"
+        ],
+        "data/loan-sources/homophone-build-audit.json.gz": [
+          "research/loan-phonology/data/loan-sources/homophone-build-audit.json.gz",
+          "e78987d8fda72f660379b30272a6d1995c6a82cb94c03928ac9c1eca572ac647"
+        ],
+        "data/loan-sources/jiefangyan.json": [
+          "research/loan-phonology/data/loan-sources/jiefangyan.json",
+          "851a779fb602c770d845f09b2703a96725b8bd5ac49249bab8b9f9ce7f8edb8d"
+        ],
+        "data/loan-sources/jishou-li-2002.tsv": [
+          "research/loan-phonology/data/loan-sources/jishou-li-2002.tsv",
+          "92a2b8d0eec1839a59e44f32024637431b1d118d98322cff7361a0c65d78d710"
+        ],
+        "data/loan-sources/jishou.tsv": [
+          "research/loan-phonology/data/loan-sources/jishou.tsv",
+          "897a94b30f87f0e5b1c88a5728afeea8620c472038fcaecc0705e06c185fe6ee"
+        ],
+        "data/loan-sources/register-sources.json": [
+          "research/loan-phonology/data/loan-sources/register-sources.json",
+          "ec12a80f9a49536150bf40463b308d3f802f32016c2d2161b502bb35d34defcd"
+        ],
+        "data/loan-sources/velar-second/GUANGYUN-LICENSE.txt": [
+          "research/loan-phonology/data/loan-sources/velar-second/GUANGYUN-LICENSE.txt",
+          "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+        ],
+        "data/loan-sources/velar-second/README.md": [
+          "research/loan-phonology/data/loan-sources/velar-second/README.md",
+          "62323ee1617a1a53da47df32cf48ae243c46c871e24d0bf464e988d37a5d0bfb"
+        ],
+        "data/loan-sources/velar-second/beyond-pages.tsv": [
+          "research/loan-phonology/data/loan-sources/velar-second/beyond-pages.tsv",
+          "51e31b22239ecf26d368d4ff4f5f3adcb847eea641fe1cd6150636450ab74874"
+        ],
+        "data/loan-sources/velar-second/focus.tsv": [
+          "research/loan-phonology/data/loan-sources/velar-second/focus.tsv",
+          "8fb4287905e9a7798d3f2e02c327a208bc01617ea686a3cdd757e5eb41fd577f"
+        ],
+        "data/loan-sources/velar-second/guangyun.csv.gz": [
+          "research/loan-phonology/data/loan-sources/velar-second/guangyun.csv.gz",
+          "6b309f72b34d2dd786e07e7422149b2a0c2539706f5e10c4d57aaa7935042f0c"
+        ],
+        "data/loan-sources/velar-second/observations.json.gz": [
+          "research/loan-phonology/data/loan-sources/velar-second/observations.json.gz",
+          "3710ee72319d1588099be87e7c3e436ac01e73520a9c00c48962b93703f3c8a6"
+        ],
+        "data/loan-sources/velar-second/phonetic-components-LICENSE.txt": [
+          "research/loan-phonology/data/loan-sources/velar-second/phonetic-components-LICENSE.txt",
+          "cf4cd0120340edea6763376725602968b4e595824ec77596efef8ac90fb9597b"
+        ],
+        "data/loan-sources/velar-second/phonetic-components-shuowen-LICENSE.txt": [
+          "research/loan-phonology/data/loan-sources/velar-second/phonetic-components-shuowen-LICENSE.txt",
+          "edaef632cbb643e4e7a221717a6c441a4c1a7c918e6e4d56debc3d8739b233f6"
+        ],
+        "data/loan-sources/velar-second/phonetic-components-shuowen.tsv": [
+          "research/loan-phonology/data/loan-sources/velar-second/phonetic-components-shuowen.tsv",
+          "85f2a6bbeceff0857d4c2c0930f095f74c5fe9bc688d9b65282ee27550a1ea1a"
+        ],
+        "data/loan-sources/velar-second/phonetic-components.md": [
+          "research/loan-phonology/data/loan-sources/velar-second/phonetic-components.md",
+          "61e2543741bca1ffabc43c727aa2efbcfe8a3f09d2568910313ea4039c39f3f1"
+        ],
+        "data/loan-sources/velar-second/phonetic-components.tsv": [
+          "research/loan-phonology/data/loan-sources/velar-second/phonetic-components.tsv",
+          "517313957a7b2e700ca5068fea998689a4d279b92836b8adf6fa53d9df5a6a24"
+        ],
+        "data/loan-sources/velar-second/screen.tsv": [
+          "research/loan-phonology/data/loan-sources/velar-second/screen.tsv",
+          "96a567c1a3c2ca512ecd507ea23122d8ef8dd47cd2f74bc5df129d9a3ac5c750"
+        ],
+        "data/loan-sources/velar-second/summary.json": [
+          "research/loan-phonology/data/loan-sources/velar-second/summary.json",
+          "4c2b69c9ef4441c691df63047f40a7722044f6cc4f8597047cdac2caf8e75035"
+        ],
+        "data/loan-sources/velar-second/test_screen.py": [
+          "research/loan-phonology/data/loan-sources/velar-second/test_screen.py",
+          "565661b2110f4884d97ef14e55939d9b0aa23761ab5c7bb5c906abc0d0461162"
+        ],
+        "data/loan-sources/yongshun.tsv": [
+          "research/loan-phonology/data/loan-sources/yongshun.tsv",
+          "0b2ae84ae483d75adf9a1eb0bcb4c8197d4c75a35a7f2c1cc67bf14d785789b6"
+        ],
+        "src/tujia_lex/loan_data/characters.json.gz": [
+          "research/loan-phonology/src/tujia_lex/loan_data/characters.json.gz",
+          "d797ac546678fc4926ce1bef1af0cb8a39468fba4630370514a3f2c5d9c8e0c9"
+        ],
+        "src/tujia_lex/loan_data/rules.json": [
+          "research/loan-phonology/src/tujia_lex/loan_data/rules.json",
+          "64d6245f171dbbefa4d2a33804b215d597d4c7bd0b80db281f952bb1afcc5af2"
+        ]
+      }
+    },
+    {
+      "repository": "bizic-apps",
+      "commit": "025299efc2a115976682e948c7fd274feee1f0fc",
+      "files": {
+        ".cache/apps/grammar/reference-grammar.md": [
+          "grammar/reference-grammar.md",
+          "e8474f72ea1e8cbb23ff6a0090b73cc870d14f68ed56e9585543b70a55cec574"
+        ]
+      }
+    }
+  ],
+  "views": {
+    ".cache/apps/docs/reference-grammar.md": [
+      ".cache/apps/grammar/reference-grammar.md",
+      ".cache/data/grammar-only/reference.jsonl",
+      "550ceb9b761dfce68a7070e5c8c6fe44a88fe07fb3d13a80e49490e496b1dd5e"
+    ]
+  },
+  "verifyOnly": [
+    "src/tujia_lex/loan_data/characters.json.gz",
+    "src/tujia_lex/loan_data/rules.json"
+  ]
+}
