@@ -19139,17 +19139,17 @@
     "term_notation",
     "accent_provenance"
   ],
-  "revision": "0c958e3a809f60ab24a394d26b7af7149a43d4fa",
+  "revision": "1ace561ee01f164c1847a12ce568cb65cd71c6e3",
   "shard_limit_bytes": 110000,
   "site_converter_sha256": {
     "grammar-notation.js": "455993460a54cfed1cdc51193524c2ba60b2d81f7bd6fa9b5eceb1f94fbacd00",
-    "ipa-normalize.js": "c1da809db1b090b150887ca9c066a27eb43f653528918d619272d2bc5035a274",
+    "ipa-normalize.js": "4e8e7053ebd9a34392ae43857f1e9371bee618b8e78740c4d9d1d275d825edf2",
     "lexical-reviews.js": "d2d7fb03c27d4da47805a69162b9334fdd3e8d95aa7359f413eeb5683052b397",
     "notation-profiles.js": "c55a952891410ff74f78253178bf3089a1af2b5a809dbc3555135b2d4cb0872b",
-    "notation-ui.js": "6e01f0a609a14ad12ec2e1f141ce30e440471bc66f20f42c4e1263a367ea4b43",
+    "notation-ui.js": "79592295b6d6f36ca7a9932560956e01b2a15550a6c98f8db3ea4e4ee1828beb",
     "southern-notation.js": "b8f7915840ab63c5c2444a33287bfa362299eaa2c059526e4d167e93e2200d3d",
     "spelling-boundaries.js": "1024abe6a4402476138bc12042733b95f43cde97bb4b0bf0a648be4ea3a1ee43",
-    "yubao.js": "0d725f4910236d611a149b52be610c0d4eed8369e8b89cb22e0a7db23222db9a"
+    "yubao.js": "4338dcdfbcf2969347251b2b9d248fb547a294a97fe70f3f6a02bf57f82f03d3"
   },
   "source": "luggroo/bizic-dictionary/site/dictionary.json.gz",
   "source_sha256": "cbd2c12aa203a5f4370ddd84036293640fdec562cc5d3b2f0f0041a5c95fb912",
