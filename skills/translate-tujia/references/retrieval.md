@@ -21,7 +21,7 @@ Verify availability before claiming a mode. Report the observed engine and curre
 
 ## Executable semantic plan
 
-Commands below run from the **bizic-translator repository/package root**, not this reference directory. Obtain the application, canonical public data and pinned model using its [README setup](https://github.com/luggroo/bizic-translator#readme). Reuse the model/index after setup.
+Commands below run from the **bizic-translator repository/package root**, not this reference directory. For BGE, follow the [installation guide](https://github.com/luggroo/bizic-translator/blob/main/docs/retrieval.md#optional-embedding-installation) and reuse the matching model and index.
 
 | Task | Command | Result |
 | --- | --- | --- |
@@ -66,7 +66,7 @@ The export is versioned, not live by assumption. Check revision, SHA-256 and ent
 <a id="read-grammar-section"></a>
 ## Read a linked grammar section
 
-First read the relevant bundled grammar topic and reuse its cited rules and complete examples. Follow the matching tujia.biz link for a named missing condition or conflict; reading the original site again is not a prerequisite for using a compiled quotation. If the page is unreadable, retain that status and continue with supported bundled evidence. The [raw reference grammar](https://raw.githubusercontent.com/luggroo/bizic-dictionary/main/docs/reference-grammar.md) is a larger fallback for a specific anchor, not a default download for every sentence. Preserve its revision separately if known. A reader search miss or truncated excerpt does not prove that a construction is absent.
+First read the relevant bundled grammar topic and reuse its cited rules and complete examples. Follow the matching tujia.biz link for a named missing condition or conflict; reading the original site again is not a prerequisite for using a compiled quotation. If the page is unreadable, retain that status and continue with supported bundled evidence. For a specific anchor, consult the [rendered reference grammar](https://raw.githubusercontent.com/luggroo/bizic-dictionary/main/docs/reference-grammar.md). [Apps](https://github.com/luggroo/bizic-apps/tree/main/grammar) maintains its templates. Dictionary combines the pinned templates with the cited material. Preserve its revision separately if known. A reader search miss or truncated excerpt does not prove that a construction is absent.
 
 With a tool that can actually inspect serialized chapter data, [grammar-reviewed-data.js](https://tujia.biz/grammar-reviewed-data.js) is another route: `REVIEWED_GRAMMAR` groups chapters under `north` and `south`, and `GRAMMAR_ANCHORS` maps anchors to chapters. This is optional and does not require executing JavaScript in the webpage-only route. Reuse any successfully retrieved chapter.
 

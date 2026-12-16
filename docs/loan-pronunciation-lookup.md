@@ -47,13 +47,21 @@ python3 scripts/lookup-loan.py 难 --target north --choices '{"0":"lán"}'
 
 ## 构建与验证
 
-```bash
-python3 -m pip install -e '.[loan-build]'
-python3 scripts/build-loan-table.py
+日常查读音直接使用编译好的查询表。改来源时，先在 [Dictionary 的借词研究目录](https://github.com/luggroo/bizic-dictionary/tree/main/research/loan-phonology) 校订，再核对 Translator 的 `inputs.lock.json`。在 Translator 根目录用独立 Python 环境运行以下命令。
+
+```sh
+python3 -m pip install -e '.[loan-build]' 'pytest>=8,<9'
+python3 scripts/pinned.py
+python3 -m pytest tests/test_loan_lookup.py tests/test_velar_components.py data/loan-sources/velar-second/test_screen.py -q
 python3 scripts/build-loan-readings.py
-python3 -m pytest tests/test_loan_lookup.py -q
+python3 scripts/build-local-readings.py
+python3 scripts/screen-velar-second.py --check
+python3 scripts/export-register-table.py --tsv data/han-registers.tsv
+python3 scripts/pinned.py --check
 ```
 
-`loan_build.py`、`characters.json.gz` 和 `rules.json` 只用于离线构建。历史同音分组事实在 `historical-homophones.json.gz`，逐字整理记录在 `homophone-build-audit.json.gz`，数量和散列在 `compiled-readings-summary.json`。这些都不是运行依赖；运行只读取 `readings.json.gz`。
+对照[借词检查工作流](https://github.com/luggroo/bizic-translator/blob/main/.github/workflows/check-loan-phonology.yml)，检查 `src/tujia_lex/loan_data/` 和 `skills/translate-tujia/assets/` 两处生成表。查询表重建后再查一次“架”，核对读音、文白标记和出处。
+
+`loan_build.py`、`characters.json.gz` 和 `rules.json` 只用于离线构建。历史同音分组事实在 `historical-homophones.json.gz`，逐字整理记录在 `homophone-build-audit.json.gz`，数量和散列在 `compiled-readings-summary.json`。日常补音读取 `readings.json.gz`，查询地方读音时读取 `local-readings.json.gz`。
 
 输出采用固定排序和 gzip 时间戳，可重复构建。CI 检查测试和生成表一致性。个人技能附带相同读音表及独立查询脚本。

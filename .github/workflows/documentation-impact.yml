@@ -1,0 +1,23 @@
+name: Documentation Impact Check
+on:
+  pull_request:
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+
+permissions:
+  contents: read
+
+jobs:
+  documentation:
+    name: Documentation Impact Check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Test documentation rules
+        run: python3 -B .github/documentation-impact/test_check.py
+      - name: Check changed files and PR description
+        run: python3 -B .github/documentation-impact/check.py --event

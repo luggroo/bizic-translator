@@ -15,7 +15,7 @@ python3 scripts/lookup-loan.py 鞋 --register 白
 
 个人安装的技能使用 `python3 <skill-root>/scripts/lookup-loan.py`，参数相同。命令只用 Python 标准库，直接读取附带的 `readings.json.gz` 或 `assets/loan-readings.json.gz`，不联网、不加载模型，也不在运行时推导字音。
 
-查询文白用字时，`--local-readings` 读取随技能附带的 `local-readings.json.gz`。`input_key` 是北部键盘的无调检索音，`source_reading` 是当地记音。`witnesses` 逐一列出来源与用例。比如第 39 页「架」的吉首两读都有例词，分别是「十字架儿」和「吵架」。查询 `--register 文` 或 `--register 白` 可按明确的文白依据筛选。重庆的补读保留其当地原注。核查范围包括《吉首方言研究》第 37–40 页、《汉字音典》吉首和重庆两份字表。中古音类线索另页可筛查。[文白对照工作簿](https://github.com/luggroo/bizic-translator/blob/main/data/han-registers.xlsx)
+查询文白用字时，`--local-readings` 读取随技能附带的 `local-readings.json.gz`。`input_key` 是北部键盘的无调检索音，`source_reading` 是当地记音。`witnesses` 逐一列出来源与用例。比如第 39 页「架」的吉首两读都有例词，分别是「十字架儿」和「吵架」。查询 `--register 文` 或 `--register 白` 可按明确的文白依据筛选。重庆的补读保留其当地原注。核查范围包括《吉首方言研究》第 37–40 页、《汉字音典》吉首和重庆两份字表。中古音类线索另页可筛查。[文白对照工作簿](https://github.com/luggroo/bizic-dictionary/blob/main/research/loan-phonology/data/han-registers.xlsx)
 
 | 返回状态 | 下一步 |
 | --- | --- |
@@ -27,4 +27,4 @@ python3 scripts/lookup-loan.py 鞋 --register 白
 
 人名按实际语境选择多音字读法；例如前缀“阿”的表内候选需按称谓／人名语境选择。将 `needs-selection` 与 `missing-character` 分开处理，前者已有候选，可继续选读。
 
-完整 UTF-8 表格为[北部表](https://github.com/luggroo/bizic-translator/blob/main/data/loan-readings-north.tsv)、[南部表](https://github.com/luggroo/bizic-translator/blob/main/data/loan-readings-south.tsv)，列为“汉字、调号拼音、IPA、分义”。整理时先保留直接记录，再用小学堂《洪武正韵》、韵典网《洪武正韵牋》及汉字音典《蒙古字韵》《中原音韵》的同音组补缺；整理证据独立保存，不进入运行时查询。
+完整 UTF-8 表格为[北部表](https://github.com/luggroo/bizic-dictionary/blob/main/research/loan-phonology/data/loan-readings-north.tsv)、[南部表](https://github.com/luggroo/bizic-dictionary/blob/main/research/loan-phonology/data/loan-readings-south.tsv)，列为“汉字、调号拼音、IPA、分义”。整理时先保留直接记录，再用小学堂《洪武正韵》、韵典网《洪武正韵牋》及汉字音典《蒙古字韵》《中原音韵》的同音组补缺；整理证据独立保存，不进入运行时查询。
