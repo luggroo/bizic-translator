@@ -1,0 +1,173 @@
+{
+  "groups": [
+    {
+      "id": "doc-check",
+      "paths": [
+        ".github/documentation-impact/*",
+        ".github/workflows/documentation-impact.yml"
+      ],
+      "docs": [
+        ".github/documentation-impact/README.md"
+      ]
+    },
+    {
+      "id": "inputs",
+      "paths": [
+        "inputs.lock.json",
+        "scripts/pinned.py",
+        "scripts/package-translator.py",
+        "pyproject.toml"
+      ],
+      "docs": [
+        "README.md",
+        "docs/README.md"
+      ],
+      "review": "检查取数、打包及离线安装说明。"
+    },
+    {
+      "id": "loans",
+      "paths": [
+        "src/tujia_lex/loan*",
+        "scripts/*loan*",
+        "scripts/*velar*",
+        "scripts/build-local-readings.py",
+        "scripts/export-register-table.py",
+        "skills/translate-tujia/scripts/lookup-loan.py",
+        "skills/translate-tujia/assets/*readings*",
+        ".github/workflows/check-loan-phonology.yml"
+      ],
+      "docs": [
+        "docs/loan-pronunciation-lookup.md",
+        "skills/translate-tujia/references/loan-pronunciation.md"
+      ],
+      "review": "确认 Dictionary 的研究文件、地区、文白读和查询用法。"
+    },
+    {
+      "id": "lexicon",
+      "paths": [
+        "scripts/verify-site-contract.py",
+        "scripts/export-readable-lexicon.py",
+        "scripts/tujia-lex-spelling.cjs",
+        "scripts/fetch-dictionary.py",
+        ".github/workflows/update-static-lexicon.yml",
+        "skills/translate-tujia/lexicon/*",
+        "src/tujia_lex/static.py",
+        "src/tujia_lex/data.py"
+      ],
+      "docs": [
+        "skills/translate-tujia/references/retrieval.md",
+        "README.md",
+        "docs/retrieval.md"
+      ],
+      "review": "核对 Dictionary 来源、Apps 的 text/contract.json 和既有词条 ID。"
+    },
+    {
+      "id": "reverse",
+      "paths": [
+        "scripts/reverse-lookup.py"
+      ],
+      "docs": [
+        "skills/translate-tujia/references/reverse-translation.md",
+        "README.md"
+      ]
+    },
+    {
+      "id": "retrieval",
+      "paths": [
+        "src/tujia_lex/cli.py",
+        "src/tujia_lex/query_plan.py",
+        "src/tujia_lex/retrieval.py",
+        "src/tujia_lex/constructions.py",
+        "src/tujia_lex/index.py",
+        "src/tujia_lex/embedding.py",
+        "scripts/lightweight-synonym-search.py",
+        "scripts/download-embedding-model.py"
+      ],
+      "docs": [
+        "skills/translate-tujia/references/retrieval.md",
+        "skills/translate-tujia/references/runtime-lifecycle.md",
+        "README.md",
+        "docs/retrieval.md"
+      ]
+    },
+    {
+      "id": "grammar",
+      "paths": [
+        "scripts/*grammar*",
+        "scripts/check_gloss_labels.py",
+        ".github/workflows/check-grammar-skill.yml"
+      ],
+      "docs": [
+        "skills/translate-tujia/SKILL.md",
+        "skills/translate-tujia/references/grammar-index.md"
+      ]
+    },
+    {
+      "id": "evaluation",
+      "paths": [
+        "scripts/evaluate-*",
+        "scripts/render-*",
+        "scripts/verify-challenge*",
+        "src/tujia_lex/evaluation.py",
+        "requirements-evaluation.txt"
+      ],
+      "docs": [
+        "docs/embedding-route-evaluation-plan.md",
+        "docs/semantic-retrieval-evaluation.md",
+        "docs/retrieval.md"
+      ]
+    },
+    {
+      "id": "showcase",
+      "paths": [
+        "showcase/site/*"
+      ],
+      "docs": [
+        "showcase/README.md"
+      ],
+      "review": "检查 Apps 与 Dictionary 展示清单及旧版 PDF 地址。"
+    },
+    {
+      "id": "tests",
+      "paths": [
+        "tests/*"
+      ],
+      "docs": [
+        "README.md",
+        "docs/loan-pronunciation-lookup.md",
+        "skills/translate-tujia/references/retrieval.md"
+      ],
+      "fallback": true
+    },
+    {
+      "id": "runs",
+      "paths": [
+        "docs/translation-runs/*",
+        "docs/evaluation/*"
+      ],
+      "docs": [
+        "showcase/README.md",
+        "docs/embedding-route-evaluation-plan.md"
+      ],
+      "fallback": true
+    },
+    {
+      "id": "pronunciation",
+      "paths": [
+        "src/tujia_lex/pronunciation.py"
+      ],
+      "docs": [
+        "skills/translate-tujia/references/notation-audit.md"
+      ]
+    },
+    {
+      "id": "package",
+      "paths": [
+        "src/tujia_lex/__init__.py"
+      ],
+      "docs": [
+        "README.md"
+      ]
+    }
+  ]
+}

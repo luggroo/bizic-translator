@@ -1,5 +1,11 @@
-# 翻译实验展示
+# 网站展示的译例
 
-docs/translation-examples、docs/translation-runs 和评测文件保留原来的实验、引文和历史输入版本。来源为 [bizic-dictionary 1ace561](https://github.com/luggroo/bizic-dictionary/tree/1ace561ee01f164c1847a12ce568cb65cd71c6e3)。历史运行脚本只作记录，不随取数执行。新实验与检索日志不自动公开。
+[原始实验记录](../docs/translation-runs/)、[翻译样例](../docs/translation-examples/)和[评测](../docs/translate-tujia-skill-evaluation.md)保留实验当时的输入版本、引文和脚本。早期材料来自 [Dictionary 1ace561](https://github.com/luggroo/bizic-dictionary/tree/1ace561ee01f164c1847a12ce568cb65cd71c6e3)。取数脚本不会运行旧实验。
 
-showcase/site 只含原网站已经展示的 HTML 和 PDF，保留路由。页面外壳、样式和交互仍由 apps 维护。应用只取经过审阅且锁中列出的文件。五份内嵌 PDF 的 JSON 由消费者根据同一份 PDF 恢复，避免再次维护整份文件。旧页面与引文的许可变化须在更新展示清单前核对，不能用历史实验代替已撤回的词条例证。
+要把新译例放上网站，先核对原文和译文的公开许可，再把选好的 HTML 或 PDF 放进 [site](site/)。网站外壳、样式和交互在 Apps 维护。
+
+1. 在 Translator 提交展示文件，记下完整提交号、路径和 SHA-256。
+2. 在 Apps 的 `dictionary.lock.json` 和 Dictionary 的 `scripts/inputs.lock.json` 更新各自使用的展示文件。两边都按清单取文件。五个旧 JSON 地址由构建程序从相应 PDF 还原。
+3. 在 Apps 预览链接和 PDF，在 Dictionary 检查读本构建。撤回译例时也要核查旧 URL、PDF 和生成的 JSON。
+
+公开仓库中已提交的实验记录可以直接访问。敏感查询和未获授权的原件另存。

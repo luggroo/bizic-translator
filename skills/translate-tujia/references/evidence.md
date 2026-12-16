@@ -44,7 +44,7 @@ If only this survey supplies the form, check editorial notes, `correctedTerm` an
 
 Keep a compact internal record per intended sense: the sources checked, their coverage, the selected attestation and why it fits. Reuse records for repeated senses and show this detail in requested audits.
 
-In the standalone `bizic-translator` project, the paths below are relative to the public-data checkout supplied as `--repo` (normally `.cache/bizic-data`), rather than the application directory. Follow the README to fetch that fixed source snapshot.
+In the standalone `bizic-translator` project, the paths below are relative to the public-data checkout supplied as `--repo` (normally `.cache/bizic-data`), rather than the application directory. See the [lookup guide](https://github.com/luggroo/bizic-translator/blob/main/docs/retrieval.md) for the Dictionary checkout. To verify grammar citations against the locked templates, run `python3 scripts/pinned.py` and use `.cache/apps/docs/reference-grammar.md` in Translator.
 
 For a story, craft, custom, or other identifiable topic, first locate related continuous texts by title, alternate names, and subject in both the structured corpus and source metadata. Inspect source metadata as well as segmented corpus entries. Read relevant passages alongside the dictionary: continuous text can establish a contextual sense, a conventional name, a collocation, or a complete predicate that isolated headwords miss.
 
