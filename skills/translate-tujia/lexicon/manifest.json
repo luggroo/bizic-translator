@@ -19146,7 +19146,7 @@
   },
   "format": 2,
   "index_keys": 241658,
-  "metadata_source_sha256": "5c18f1328998c832a80347dfd65e6ba76de38ea618f3cc6c51dc284467fe4800",
+  "metadata_source_sha256": "d5849ca70678a0672c61404928d54ae0332c10a5c544a54f3824a97f0f3c802c",
   "record_fields": [
     "entry_id",
     "attestation_id",
@@ -19163,7 +19163,7 @@
     "term_notation",
     "accent_provenance"
   ],
-  "revision": "f053dad881760cb2ca2a595bf3adacaf7a0397a7",
+  "revision": "36a17a847cf590607ab4dec2cae9a0dd5d4463f4",
   "shard_limit_bytes": 110000,
   "site_converter_sha256": {
     "grammar-notation.js": "455993460a54cfed1cdc51193524c2ba60b2d81f7bd6fa9b5eceb1f94fbacd00",
@@ -20175,6 +20175,16 @@
       "dialect": "未标明",
       "locations": [],
       "title": "STEDT · Tian 86"
+    },
+    "tujia-textbook-4": {
+      "canonical_id": "tujia-textbook-4",
+      "dialect": "北部",
+      "locations": [
+        "湘西",
+        "龙山",
+        "永顺"
+      ],
+      "title": "《土家语课本》第四册"
     },
     "wiktionary-proto-tujia": {
       "canonical_id": "wiktionary-proto-tujia",
